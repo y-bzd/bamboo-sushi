@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAMBOO SUSHI</title>
+    <link rel="icon" href="images/Logo_Bamboo.png">
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Découvrez Bamboo Sushi. Des sushis, pad thai, loc lac et bo bun d'exception. Livraison express disponible.">
+    <!-- Google Fonts: Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <!-- Styles CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="no-select">
+
+    <!-- A. HEADER / HERO SECTION -->
+    <header class="hero">
+        <nav class="main-nav">
+            <!-- Bouton Burger Mobile -->
+            <div class="burger-menu" id="burger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#menu" class="nav-link">Nos best-sellers</a></li>
+                <li><a href="#commande" class="nav-link">Commander / Réserver</a></li>
+                <li><a href="#avis" class="nav-link">Avis</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+        <img src="images/Logo_Bamboo.png" alt="Bamboo Sushi Logo" id="accueil" class="main-logo">
+    </header>
+    <div class="hero-img-container">
+        <img src="images/sushi_sans_fond.png" alt="Signature Bamboo Sushi">
+    </div>
+
+
+
+    <!-- B. BEST SELLERS SECTION -->
+    <section class="section-padding best-sellers" id="menu">
+        <h2>Nos Best Sellers</h2>
+        <div class="grid">
+            <!-- Carte 1 -->
+            <article class="card">
+                <img src="images/pad_thai_sans_fond.png" alt="Pad Thai" loading="lazy" decoding="async">
+                <h3>PAD THAI</h3>
+                <p>Nouilles de riz sautées, cacahuètes, citron vert.</p>
+            </article>
+
+            <!-- Carte 2 -->
+            <article class="card">
+                <img src="images/lok_lak_sans_fond.png" alt="Boeuf Loc Lac" loading="lazy" decoding="async">
+                <h3>BOEUF LOC LAC</h3>
+                <p>Dés de bœuf tendre marinés au wok, riz rouge à la tomate, œuf au plat, sauce citron-poivre.</p>
+            </article>
+
+            <!-- Carte 3 -->
+            <article class="card">
+                <img src="images/bobun_sans_fond.png" alt="Bo Bun" loading="lazy" decoding="async">
+                <h3>BO BUN</h3>
+                <p>Poulet mariné à la citronnelle, nems croustillants, vermicelles, menthe fraîche et cacahuètes.</p>
+            </article>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;">
+            <a href="menu.html" class="btn"
+                style="background-color: transparent; border: 2px solid var(--accent-color); color: var(--accent-color); box-shadow: none;">VOIR
+                TOUT LE MENU</a>
+        </div>
+    </section>
+
+    <!-- C. DELIVERY SECTION -->
+    <section class="delivery" id="commande">
+        <div class="section-padding" style="padding: 0;">
+            <h2>COMMANDER OU RÉSERVER</h2>
+            <div class="delivery-action" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
+                <a href="https://lebamboo.foxorders.fr/shops" target="_blank" class="btn btn-large">COMMANDER
+                    MAINTENANT</a>
+                <a href="https://www.thefork.fr/" target="_blank" class="btn btn-large btn-outline">RÉSERVER UNE
+                    TABLE</a>
+            </div>
+            <p class="delivery-ou">ou via nos partenaires</p>
+            <div class="delivery-partners">
+                <a href="https://www.ubereats.com/fr/store/le-bamboo/Zh4V86ugTOC_d8D4iT2iDw?srsltid=AfmBOor88go0qI95JVlA7rVsuplW6NFnoA6gafuut2JYG8Hwru6Fige9"
+                    target="_blank" class="partner-box">Uber Eats</a>
+                <a href="https://deliveroo.fr/fr/menu/paris/argenteuil-les-coteaux/le-bambou" target="_blank"
+                    class="partner-box">Deliveroo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- E. REVIEWS SECTION -->
+    <section class="section-padding reviews-section" id="avis">
+        <h2>Ils nous recommandent</h2>
+        <div class="rating-badges">
+            <div class="badge google-badge">
+                <span class="badge-icon">G</span>
+                <div class="badge-text">
+                    <span class="badge-score">4,6/5</span>
+                    <span class="badge-reviews">388 avis</span>
+                </div>
+            </div>
+            <div class="badge thefork-badge">
+                <span class="badge-icon">TF</span>
+                <div class="badge-text">
+                    <span class="badge-score">9,0/10</span>
+                    <span class="badge-reviews">62 avis</span>
+                </div>
+            </div>
+        </div>
+        <br>
+        <div class="carousel-container">
+            <div class="carousel-track">
+                <!-- Vraies Reviews -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="reviewer-name">Mohamed S.</span>
+                        <span class="review-stars">★★★★★</span>
+                    </div>
+                    <p class="review-text">"Un accueil très chaleureux, des plats frais avec des quantités généreuses et
+                        un environnement propre. Encore merci pour ce bon moment."</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="reviewer-name">Florent J.</span>
+                        <span class="review-stars">★★★★★</span>
+                    </div>
+                    <p class="review-text">"Entrée : chou aux crevettes, plat : loc lac de bœuf, dessert : fondant
+                        chocolat. Le tout était excellent ! De l'entrée au dessert je me suis régalé !"</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="reviewer-name">Joseph F.</span>
+                        <span class="review-stars">★★★★★</span>
+                    </div>
+                    <p class="review-text">"Tout etait parfait et delicieux, california, maki, sashimi, yakitori. Le
+                        cadre est tres agreable. Nous reviendrons. Merci."</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="reviewer-name">Sofiane S.</span>
+                        <span class="review-stars">★★★★★</span>
+                    </div>
+                    <p class="review-text">"Excellent restaurant ! L'accueil était chaleureux, le service impeccable et
+                        les plats délicieux du début à la fin. J'y reviendrai sans hésiter !"</p>
+                </div>
+                <!-- Duplication pour l'effet infini -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="reviewer-name">Mohamed S.</span>
+                        <span class="review-stars">★★★★★</span>
+                    </div>
+                    <p class="review-text">"Un accueil très chaleureux, des plats frais avec des quantités généreuses et
+                        un environnement propre. Encore merci pour ce bon moment."</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="reviewer-name">Florent J.</span>
+                        <span class="review-stars">★★★★★</span>
+                    </div>
+                    <p class="review-text">"Entrée : chou aux crevettes, plat : loc lac de bœuf, dessert : fondant
+                        chocolat. Le tout était excellent ! De l'entrée au dessert je me suis régalé !"</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="reviewer-name">Joseph F.</span>
+                        <span class="review-stars">★★★★★</span>
+                    </div>
+                    <p class="review-text">"Tout etait parfait et delicieux, california, maki, sashimi, yakitori. Le
+                        cadre est tres agreable. Nous reviendrons. Merci."</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="reviewer-name">Sofiane S.</span>
+                        <span class="review-stars">★★★★★</span>
+                    </div>
+                    <p class="review-text">"Excellent restaurant ! L'accueil était chaleureux, le service impeccable et
+                        les plats délicieux du début à la fin. J'y reviendrai sans hésiter !"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- D. FOOTER -->
+    <footer id="contact">
+        <div class="footer-container">
+            <!-- Colonne Gauche (Infos) -->
+            <div class="footer-info">
+                <h3>NOUS TROUVER</h3>
+                <p><span>📍</span> 265 Av. du Maréchal Joffre, 95100 Argenteuil</p>
+                <p><span>📞</span> <a href="tel:+33130763699">01 30 76 36 99</a></p>
+                <p><span>🕑</span>
+                    <span>
+                        <strong>HORAIRES :</strong><br>
+                        Lun - Jeu : 18h00 - 23h30<br>
+                        Ven - Sam : 18h00 - 00h00<br>
+                        Dimanche : 18h00 - 23h30
+                    </span>
+                </p>
+
+                <div class="social-icons">
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/lebamboo95/" target="_blank"
+                        aria-label="Instagram de Bamboo Sushi">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                        </svg>
+                    </a>
+                    <!-- TikTok -->
+                    <a href="https://www.tiktok.com/@le.bamboo.95" target="_blank" aria-label="TikTok de Bamboo Sushi">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12.525.02c1.31-.02 2.61-.014 3.91-.014.12 1.54.81 3.03 1.88 4.09 1.07 1.06 2.55 1.75 4.09 1.88v3.9c-1.63-.04-3.23-.46-4.66-1.23v7.45c0 3.8-3.08 6.89-6.89 6.89-3.8 0-6.89-3.09-6.89-6.89s3.09-6.89 6.89-6.89c.14 0 .28.01.42.02v3.91c-.14-.02-.28-.02-.42-.02-1.66 0-3.01 1.35-3.01 3.01s1.35 3.01 3.01 3.01c1.65 0 3-1.35 3-3.01V.021z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Colonne Droite (Map) -->
+            <div class="footer-map">
+                <!-- Iframe Google Maps avec filtres CSS -->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2618.7758503831737!2d2.2476595156711867!3d48.950791279294244!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e6660dc7d7a5b1%3A0x6bfe7c0f1d054f15!2s265%20Av.%20du%20Mar%C3%A9chal%20Joffre%2C%2095100%20Argenteuil!5e0!3m2!1sfr!2sfr!4v1683400000000!5m2!1sfr!2sfr"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                    title="Emplacement de Bamboo Sushi sur la carte">
+                </iframe>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Bamboo Sushi. Tous droits réservés. <span class="footer-credit">| Site réalisé par <a
+                        href="https://github.com/y-bzd" target="_blank">y-bzd</a></span></p>
+        </div>
+    </footer>
+
+    <!-- Script JS -->
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>
