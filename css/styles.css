@@ -1007,3 +1007,10 @@ footer {
     line-height: 1.6;
     font-style: italic;
 }
+
+/*10. CORRECTION BUG IPHONE (FOND PIXELISÉ)*/
+@media screen and (max-width: 900px) {
+    body {
+        background-attachment: scroll; 
+    }
+}
