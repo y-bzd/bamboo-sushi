@@ -46,4 +46,14 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+
+    // Fermer le menu si on clique en dehors du menu et du bouton burger
+    document.addEventListener('click', (e) => {
+        if (navLinks && burgerMenu) {
+            if (navLinks.classList.contains('active') && !navLinks.contains(e.target) && !burgerMenu.contains(e.target)) {
+                navLinks.classList.remove('active');
+                burgerMenu.classList.remove('open');
+            }
+        }
+    });
 });

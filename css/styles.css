@@ -55,9 +55,9 @@ body::before {
     background-position: center;
     background-color: var(--bg-color);
 
-    /* Traitement Luxe : opacité très faible et blend mode pour se fondre dans le sombre */
-    opacity: 0.3;
-    /* Ajusté pour être à peine perceptible */
+    /* Traitement Luxe : on ajoute un flou pour lisser l'image sur mobile (éviter l'effet pixel) */
+    opacity: 0.2;
+    filter: blur(5px);
     background-blend-mode: overlay;
 
     /* Vignettage : assombrit les bords pour garder l'attention au centre */
@@ -153,7 +153,8 @@ a {
     padding-top: 100px;
     /* Reduced to accommodate nav */
     position: relative;
-    z-index: 1;
+    z-index: 10;
+    /* Augmenté pour être au dessus des badges (z-index 2) */
 }
 
 /* =========================================
@@ -226,6 +227,8 @@ a {
     gap: 6px;
     position: absolute;
     right: 30px;
+    z-index: 2000;
+    /* Toujours au dessus du menu qui coulisse */
 }
 
 .burger-menu span {
@@ -608,6 +611,11 @@ footer {
 
 /* Mobile & Tablette (Menu Burger) */
 @media (max-width: 900px) {
+
+    /* Correction de la taille du titre avis sur mobile */
+    .reviews-section h2 {
+        font-size: 2rem;
+    }
 
     /* Adjusted to 900px to ensure menu fits better */
     .burger-menu {
