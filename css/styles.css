@@ -166,8 +166,64 @@ a {
 }
 
 /* =========================================
-   3.5 NAVIGATION MENU (Sticky & Burger)
+   3.5 NAVIGATION MENU (Sticky & Burger & Lang)
    ========================================= */
+
+/* Language Dropdown */
+.lang-dropdown-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.lang-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.lang-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 10px;
+    background: rgba(18, 18, 18, 0.95);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    list-style: none;
+    padding: 10px 0;
+    min-width: 100px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all var(--transition-speed) ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    z-index: 2000;
+}
+
+.lang-dropdown-container:hover .lang-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.lang-menu li a {
+    display: block;
+    padding: 10px 20px;
+    color: var(--text-desc);
+    transition: background var(--transition-speed) ease, color var(--transition-speed) ease;
+    text-align: center;
+    font-weight: 600;
+}
+
+.lang-menu li a:hover {
+    background: rgba(140, 198, 63, 0.1);
+    color: var(--accent-color);
+}
+
 .main-nav {
     position: fixed;
     /* Sticky Header */
@@ -326,6 +382,57 @@ a {
 
     100% {
         transform: translateY(0px);
+    }
+}
+
+/* Scroll Indicator */
+.scroll-indicator {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto 60px auto;
+    width: 60px;
+    cursor: pointer;
+    color: var(--text-title);
+    transition: color var(--transition-speed) ease, transform var(--transition-speed) ease;
+    z-index: 20;
+    position: relative;
+    text-decoration: none;
+}
+
+.scroll-indicator:hover {
+    color: var(--accent-color);
+    transform: scale(1.1);
+}
+
+.arrow-down {
+    width: 35px;
+    height: 35px;
+    animation: bounce 2s infinite;
+}
+
+.arrow-down-2 {
+    margin-top: -20px;
+    animation: bounce 2s infinite 0.2s;
+}
+
+@keyframes bounce {
+
+    0%,
+    20%,
+    50%,
+    80%,
+    100% {
+        transform: translateY(0);
+    }
+
+    40% {
+        transform: translateY(-10px);
+    }
+
+    60% {
+        transform: translateY(-5px);
     }
 }
 
@@ -1015,6 +1122,3 @@ footer {
     line-height: 1.6;
     font-style: italic;
 }
-
-
-

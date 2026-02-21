@@ -29,12 +29,31 @@
                 <span></span>
             </div>
             <ul class="nav-links" id="nav-links">
-                <li><a href="menu.html" class="nav-link">Menu</a></li>
-                <li><a href="#accueil" class="nav-link">Accueil</a></li>
-                <li><a href="#menu" class="nav-link">Nos best-sellers</a></li>
-                <li><a href="#commande" class="nav-link">Commander / Réserver</a></li>
-                <li><a href="#avis" class="nav-link">Avis</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="menu.html" class="nav-link" data-i18n="menu">Menu</a></li>
+
+                <li><a href="#accueil" class="nav-link" data-i18n="accueil">Accueil</a></li>
+
+                <li><a href="#menu" class="nav-link" data-i18n="best-sellers">Nos best-sellers</a></li>
+
+                <li><a href="#commande" class="nav-link" data-i18n="commande">Commander / Réserver</a></li>
+
+                <li><a href="#avis" class="nav-link" data-i18n="avis">Avis</a></li>
+
+                <li><a href="#contact" class="nav-link" data-i18n="contact">Contact</a></li>
+
+                <li class="lang-dropdown-container">
+                    <a href="#" class="nav-link lang-btn">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path
+                                d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm6.93 6h-2.95c-.32-1.25-.78-2.45-1.38-3.56 1.84.63 3.37 1.91 4.33 3.56zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2 0 .68.06 1.34.14 2H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56-1.84-.63-3.37-1.9-4.33-3.56zm2.95-8H5.08c.96-1.66 2.49-2.93 4.33-3.56C8.81 5.55 8.35 6.75 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66c-.09-.66-.16-1.32-.16-2 0-.68.07-1.35.16-2h4.68c.09.65.16 1.32.16 2 0 .68-.07 1.34-.16 2zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95c-.96 1.65-2.49 2.93-4.33 3.56zM16.36 14c.08-.66.14-1.32.14-2 0-.68-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2h-3.38z" />
+                        </svg>
+                        FR
+                    </a>
+                    <ul class="lang-menu">
+                        <li><a href="#">FR</a></li>
+                        <li><a href="#">EN</a></li>
+                    </ul>
+                </li>
             </ul>
         </nav>
         <img src="images/Logo_Bamboo.png" alt="Bamboo Sushi Logo" id="accueil" class="main-logo">
@@ -43,37 +62,53 @@
         <img src="images/sushi_sans_fond.png" alt="Signature Bamboo Sushi">
     </div>
 
-
+    <!-- Scroll Down Indicator -->
+    <a href="#menu" class="scroll-indicator" aria-label="Descendre vers le menu">
+        <svg viewBox="0 0 24 24" fill="currentColor" class="arrow-down">
+            <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
+        </svg>
+        <svg viewBox="0 0 24 24" fill="currentColor" class="arrow-down arrow-down-2">
+            <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
+        </svg>
+    </a>
 
     <!-- B. BEST SELLERS SECTION -->
     <section class="section-padding best-sellers" id="menu">
-        <h2>Nos Best Sellers</h2>
+        <h2 data-i18n="best-sellers-title">Nos Best Sellers</h2>
+
         <div class="grid">
             <!-- Carte 1 -->
             <article class="card">
                 <img src="images/pad_thai_sans_fond.png" alt="Pad Thai" loading="lazy" decoding="async">
                 <h3>PAD THAI</h3>
-                <p>Nouilles de riz sautées, cacahuètes, citron vert.</p>
+                <p data-i18n="pad-thai-desc">Nouilles de riz sautées, cacahuètes, citron vert.</p>
+
             </article>
 
             <!-- Carte 2 -->
             <article class="card">
                 <img src="images/lok_lak_sans_fond.png" alt="Boeuf Loc Lac" loading="lazy" decoding="async">
                 <h3>BOEUF LOC LAC</h3>
-                <p>Dés de bœuf tendre marinés au wok, riz rouge à la tomate, œuf au plat, sauce citron-poivre.</p>
+                <p data-i18n="loc-lac-desc">Dés de bœuf tendre marinés au wok, riz rouge à la tomate, œuf au plat, sauce
+                    citron-poivre.</p>
+
             </article>
 
             <!-- Carte 3 -->
             <article class="card">
                 <img src="images/bobun_sans_fond.png" alt="Bo Bun" loading="lazy" decoding="async">
                 <h3>BO BUN</h3>
-                <p>Poulet mariné à la citronnelle, nems croustillants, vermicelles, menthe fraîche et cacahuètes.</p>
+                <p data-i18n="bo-bun-desc">Poulet mariné à la citronnelle, nems croustillants, vermicelles, menthe
+                    fraîche et cacahuètes.</p>
+
             </article>
         </div>
 
         <div style="text-align: center; margin-top: 50px;">
             <a href="menu.html" class="btn"
-                style="background-color: transparent; border: 2px solid var(--accent-color); color: var(--accent-color); box-shadow: none;">VOIR
+                style="background-color: transparent; border: 2px solid var(--accent-color); color: var(--accent-color); box-shadow: none;"
+                data-i18n="view-menu">VOIR
+
                 TOUT LE MENU</a>
         </div>
     </section>
@@ -81,14 +116,20 @@
     <!-- C. DELIVERY SECTION -->
     <section class="delivery" id="commande">
         <div class="section-padding" style="padding: 0;">
-            <h2>COMMANDER OU RÉSERVER</h2>
+            <h2 data-i18n="delivery-title">COMMANDER OU RÉSERVER</h2>
+
             <div class="delivery-action" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
-                <a href="https://lebamboo.foxorders.fr/shops" target="_blank" class="btn btn-large">COMMANDER
+                <a href="https://lebamboo.foxorders.fr/shops" target="_blank" class="btn btn-large"
+                    data-i18n="order-now">COMMANDER
+
                     MAINTENANT</a>
-                <a href="https://www.thefork.fr/" target="_blank" class="btn btn-large btn-outline">RÉSERVER UNE
+                <a href="https://www.thefork.fr/" target="_blank" class="btn btn-large btn-outline"
+                    data-i18n="reserve-table">RÉSERVER UNE
+
                     TABLE</a>
             </div>
-            <p class="delivery-ou">ou via nos partenaires</p>
+            <p class="delivery-ou" data-i18n="partners-text">ou via nos partenaires</p>
+
             <div class="delivery-partners">
                 <a href="https://www.ubereats.com/fr/store/le-bamboo/Zh4V86ugTOC_d8D4iT2iDw?srsltid=AfmBOor88go0qI95JVlA7rVsuplW6NFnoA6gafuut2JYG8Hwru6Fige9"
                     target="_blank" class="partner-box">Uber Eats</a>
@@ -100,7 +141,8 @@
 
     <!-- E. REVIEWS SECTION -->
     <section class="section-padding reviews-section" id="avis">
-        <h2>Ils nous recommandent</h2>
+        <h2 data-i18n="reviews-title">Ils nous recommandent</h2>
+
         <div class="rating-badges">
             <div class="badge google-badge">
                 <span class="badge-icon">G</span>
@@ -195,12 +237,14 @@
         <div class="footer-container">
             <!-- Colonne Gauche (Infos) -->
             <div class="footer-info">
-                <h3>NOUS TROUVER</h3>
+                <h3 data-i18n="find-us">NOUS TROUVER</h3>
+
                 <p><span>📍</span> 265 Av. du Maréchal Joffre, 95100 Argenteuil</p>
                 <p><span>📞</span> <a href="tel:+33130763699">01 30 76 36 99</a></p>
                 <p><span>🕑</span>
                     <span>
-                        <strong>HORAIRES :</strong><br>
+                        <strong data-i18n="hours-title">HORAIRES :</strong><br>
+
                         Lun - Jeu : 18h00 - 23h30<br>
                         Ven - Sam : 18h00 - 00h00<br>
                         Dimanche : 18h00 - 23h30
@@ -238,8 +282,9 @@
         </div>
 
         <div class="footer-bottom">
-            <p>&copy; 2026 Bamboo Sushi. Tous droits réservés. <span class="footer-credit">| Site réalisé par <a
-                        href="https://github.com/y-bzd" target="_blank">y-bzd</a></span></p>
+            <p>&copy; 2026 Bamboo Sushi. Tous droits réservés. <span class="footer-credit">| <span
+                        data-i18n="footer-credit">Site réalisé par</span> <a href="https://github.com/y-bzd"
+                        target="_blank">y-bzd</a></span></p>
         </div>
     </footer>
 

@@ -28,15 +28,35 @@
                 <span></span>
             </div>
             <ul class="nav-links" id="nav-links">
-                <li><a href="menu.html" class="nav-link active">Menu</a></li>
-                <li><a href="index.html#accueil" class="nav-link">Accueil</a></li>
-                <li><a href="index.html#menu" class="nav-link">Nos best-sellers</a></li>
-                <li><a href="index.html#commande" class="nav-link">Commander / Réserver</a></li>
-                <li><a href="index.html#avis" class="nav-link">Avis</a></li>
-                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                <li><a href="menu.html" class="nav-link active" data-i18n="menu">Menu</a></li>
+
+                <li><a href="index.html#accueil" class="nav-link" data-i18n="accueil">Accueil</a></li>
+
+                <li><a href="index.html#menu" class="nav-link" data-i18n="best-sellers">Nos best-sellers</a></li>
+
+                <li><a href="index.html#commande" class="nav-link" data-i18n="commande">Commander / Réserver</a></li>
+
+                <li><a href="index.html#avis" class="nav-link" data-i18n="avis">Avis</a></li>
+
+                <li><a href="index.html#contact" class="nav-link" data-i18n="contact">Contact</a></li>
+
+                <li class="lang-dropdown-container">
+                    <a href="#" class="nav-link lang-btn">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path
+                                d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm6.93 6h-2.95c-.32-1.25-.78-2.45-1.38-3.56 1.84.63 3.37 1.91 4.33 3.56zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2 0 .68.06 1.34.14 2H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56-1.84-.63-3.37-1.9-4.33-3.56zm2.95-8H5.08c.96-1.66 2.49-2.93 4.33-3.56C8.81 5.55 8.35 6.75 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66c-.09-.66-.16-1.32-.16-2 0-.68.07-1.35.16-2h4.68c.09.65.16 1.32.16 2 0 .68-.07 1.34-.16 2zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95c-.96 1.65-2.49 2.93-4.33 3.56zM16.36 14c.08-.66.14-1.32.14-2 0-.68-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2h-3.38z" />
+                        </svg>
+                        FR
+                    </a>
+                    <ul class="lang-menu">
+                        <li><a href="#">FR</a></li>
+                        <li><a href="#">EN</a></li>
+                    </ul>
+                </li>
             </ul>
         </nav>
-        <h1>NOTRE CARTE</h1>
+        <h1 data-i18n="menu-title">NOTRE CARTE</h1>
+
     </header>
 
     <main>
@@ -44,13 +64,17 @@
 
             <!-- SECTION FORMULES -->
             <section>
-                <h2 class="category-title">NOS FORMULES</h2>
+                <h2 class="category-title" data-i18n="formules-title">NOS FORMULES</h2>
+
                 <div class="menu-grid">
 
                     <!-- Formules Classiques -->
                     <article class="card">
-                        <h3>FORMULES CLASSIQUES</h3>
-                        <p class="menu-note">Accompagnement : riz blanc ou Soupe Miso ou Salade de choux</p>
+                        <h3 data-i18n="classique-title">FORMULES CLASSIQUES</h3>
+
+                        <p class="menu-note" data-i18n="classique-note">Accompagnement : riz blanc ou Soupe Miso ou
+                            Salade de choux</p>
+
 
                         <ul class="menu-list">
                             <li>
@@ -474,11 +498,14 @@
 
             <!-- BOUTON RETOUR & COMMANDE -->
             <div style="text-align: center; margin-top: 80px;">
-                <a href="https://lebamboo.foxorders.fr/shops" target="_blank" class="btn"
-                    style="margin-right: 20px;">COMMANDER EN LIGNE</a>
+                <a href="https://lebamboo.foxorders.fr/shops" target="_blank" class="btn" style="margin-right: 20px;"
+                    data-i18n="order-online">COMMANDER EN LIGNE</a>
+
                 <a href="index.html" class="btn"
-                    style="background-color: transparent; border: 2px solid var(--text-title); box-shadow: none;">RETOUR
+                    style="background-color: transparent; border: 2px solid var(--text-title); box-shadow: none;"
+                    data-i18n="back-home">RETOUR
                     À L'ACCUEIL</a>
+
             </div>
 
         </div>
@@ -489,12 +516,14 @@
         <div class="footer-container">
             <!-- Colonne Gauche (Infos) -->
             <div class="footer-info">
-                <h3>NOUS TROUVER</h3>
+                <h3 data-i18n="find-us">NOUS TROUVER</h3>
+
                 <p><span>📍</span> 265 Av. du Maréchal Joffre, 95100 Argenteuil</p>
                 <p><span>📞</span> <a href="tel:+33130763699">01 30 76 36 99</a></p>
                 <p><span>🕑</span>
                     <span>
-                        <strong>HORAIRES :</strong><br>
+                        <strong data-i18n="hours-title">HORAIRES :</strong><br>
+
                         Lun - Jeu : 18h00 - 23h30<br>
                         Ven - Sam : 18h00 - 00h00<br>
                         Dimanche : 18h00 - 23h30
@@ -531,8 +560,9 @@
         </div>
 
         <div class="footer-bottom">
-            <p>&copy; 2026 Bamboo Sushi. Tous droits réservés. <span class="footer-credit">| Site réalisé par <a
-                        href="https://github.com/y-bzd" target="_blank">y-bzd</a></span></p>
+            <p>&copy; 2026 Bamboo Sushi. Tous droits réservés. <span class="footer-credit">| <span
+                        data-i18n="footer-credit">Site réalisé par</span> <a href="https://github.com/y-bzd"
+                        target="_blank">y-bzd</a></span></p>
         </div>
     </footer>
 
