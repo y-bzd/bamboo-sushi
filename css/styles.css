@@ -24,11 +24,6 @@ html {
 
 body {
     background-color: var(--bg-color);
-    background-image: url('../images/bamboo_sombre.png');
-    /* Nouvelle image sombre */
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
     /* Parallax effect */
     color: var(--text-desc);
     font-family: var(--font-main);
@@ -36,6 +31,19 @@ body {
     line-height: 1.6;
     min-height: 100vh;
     position: relative;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    background-image: url('../images/bamboo_sombre.png');
+    background-size: cover;
+    background-position: center;
 }
 
 /* Semi-transparent dark overlay to ensure text readability against the background */
@@ -1008,9 +1016,5 @@ footer {
     font-style: italic;
 }
 
-/*10. CORRECTION BUG IPHONE (FOND PIXELISÉ)*/
-@media screen and (max-width: 900px) {
-    body {
-        background-attachment: scroll; 
-    }
-}
+
+
